@@ -46,6 +46,7 @@ teaScriptUtils 是個人日常腳本庫。全部腳本平鋪在 repo 根目錄�
 | `clearUp.sh` | 清空系統 log 與 bash history（需 root） |
 | `pk.sh` | `kill -9` 所有 grep 到的 process |
 | `flattenfiles.sh` | 搬動目錄下所有檔案，改變目錄結構 |
+| `clean_large_caches.sh` | 預設預覽 `~/.cache`、`/tmp`、`~/Library/Caches` 下磁碟用量大於 200 MB 的第一層子資料夾；加 `--delete` 才永久刪除 |
 
 ### 需 sudo / 特殊權限
 
